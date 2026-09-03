@@ -1,31 +1,59 @@
-# TIBOX Sales Hub
+# TIBOX Navigator / Sales Hub
 
-Prototipo interno de habilitación comercial para organizar el portafolio TIBOX por áreas y servicios.
+Prototipo interno de habilitación comercial para organizar el portafolio TIBOX, novedades y material de apoyo al equipo comercial.
 
-## Estructura
+## Inicio y avisos
 
-- **Cloud**: Microsoft Azure, Amazon Web Services
-- **Microsoft 365**
-- **Ciberseguridad**: Respaldo con Veeam Backup
+La pantalla de Inicio incorpora un centro de información comercial con:
 
-Cada servicio incluye:
+- Avisos destacados.
+- Ofertas y campañas.
+- Nuevos servicios.
+- Noticias e información interna.
+- Filtros por categoría.
+- Vista resumida y opción **Ver más**.
+- Fecha de publicación y vigencia.
+- Estado Publicado / Borrador.
 
-- Qué es
-- Texto comercial principal
-- Beneficios de trabajar con TIBOX
-- Dolores que resuelve
-- Qué vender
-- Cómo vender
-- Pricing / modelo de cobro
-- Experiencia editable
-- Material comercial
+En modo Administrador se pueden crear y editar avisos con un editor enriquecido que admite:
+
+- Títulos y subtítulos.
+- Negrita y cursiva.
+- Listas.
+- Tablas.
+- Links.
+- Imágenes de portada.
+- Imágenes dentro del contenido, incluyendo pegado desde el portapapeles.
+- Resaltado de fragmentos de texto.
+- Avisos destacados en el Inicio.
+
+## Portafolio
+
+Áreas iniciales:
+
+- Cloud.
+- Microsoft 365.
+- Ciberseguridad.
+- Infraestructura TI.
+- IA y Automatización.
+- Datos y Analítica.
+- Soporte y Operaciones TI.
+- TIBOX Cloud.
+
+Cada servicio puede incluir:
+
+- Qué es.
+- Texto comercial principal.
+- Beneficios de trabajar con TIBOX.
+- Dolores que resuelve.
+- Qué vender.
+- Cómo vender.
+- Pricing / modelo de cobro.
+- Experiencia.
+- Material comercial.
 
 ## Uso
 
 Abrir `index.html` en el navegador o publicar el repositorio con GitHub Pages.
 
-## Material comercial
-
-Los documentos asociados a servicios se almacenan en la carpeta `materiales/`.
-
-> Este repositorio contiene un prototipo. Para una versión productiva, el editor de experiencia y la carga de archivos deberían persistir en una fuente central como SharePoint, Dataverse o un backend propio.
+> Este repositorio contiene un prototipo. Actualmente los cambios realizados en modo Administrador se almacenan en `localStorage` del navegador. En una versión productiva, avisos, contenido y archivos deberían persistir en SQL Server, SharePoint, Dataverse o un backend propio con autenticación y roles.
