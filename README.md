@@ -2,15 +2,25 @@
 
 Prototipo interno de habilitación comercial para organizar el portafolio TIBOX, novedades y material de apoyo al equipo comercial.
 
-## Inicio y avisos
+## Inicio
 
-La pantalla de Inicio incorpora un centro de información comercial con:
+La pantalla de Inicio muestra un resumen ejecutivo de la información comercial:
 
-- Avisos destacados.
-- Ofertas y campañas.
-- Nuevos servicios.
-- Noticias e información interna.
-- Filtros por categoría.
+- **Máximo 2 avisos destacados**.
+- **Los últimos 5 avisos y novedades** publicados.
+- Acceso directo al historial completo.
+- Áreas y servicios TIBOX.
+- Buscador de servicios.
+
+## Avisos y novedades
+
+Existe una pestaña independiente **Avisos y novedades** que funciona como historial completo de publicaciones.
+
+Incluye:
+
+- Historial ordenado desde lo más reciente.
+- Buscador.
+- Filtros por Oferta, Nuevo servicio, Noticia e Interno.
 - Vista resumida y opción **Ver más**.
 - Fecha de publicación y vigencia.
 - Estado Publicado / Borrador.
@@ -23,9 +33,9 @@ En modo Administrador se pueden crear y editar avisos con un editor enriquecido 
 - Tablas.
 - Links.
 - Imágenes de portada.
-- Imágenes dentro del contenido, incluyendo pegado desde el portapapeles.
+- Imágenes dentro del contenido.
 - Resaltado de fragmentos de texto.
-- Avisos destacados en el Inicio.
+- Opción de destacar avisos en el Inicio.
 
 ## Portafolio
 
