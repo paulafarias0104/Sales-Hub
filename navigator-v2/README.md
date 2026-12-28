@@ -34,3 +34,13 @@
 - Revisar seguridad, accesibilidad, compatibilidad visual y políticas de contenidos antes de desplegar.
 
 No fusionar automáticamente a main: la rama sirve de referencia visual y funcional para adaptar al sistema real.
+
+## Mi espacio — Rediseño v3
+
+La vista de inicio mantiene las funciones del prototipo y aplica la propuesta visual revisada: saludo azul marino, tres indicadores independientes, **Avisos y novedades inmediatamente debajo**, acceso a Soluciones, y dos columnas con Tu próxima meta, Desafíos comerciales y Mis credenciales. En móvil las secciones se apilan conservando ese orden.
+
+- Las tarjetas consultan los datos existentes del prototipo; no hay nuevos montos, fechas, metas ni cursos codificados en la vista. Las portadas WebP son recursos temáticos reutilizables.
+- Se priorizan los cursos pendientes asignados, los desafíos vigentes y los avisos destacados. Los desafíos futuros se identifican como próximos.
+- Los botones abren los módulos existentes. El acceso a Mis credenciales lleva a la sección de acreditaciones existente de Mis cubos.
+- No modifica los procesos de almacenamiento, SSO, evaluación ni asignación de cubos. Usar como referencia para incorporar al sistema real sin sustituir sus datos.
+- Prueba de lógica y navegación básica sin dependencias: `node navigator-v2/tests/home-smoke.cjs` desde la raíz del repositorio. Antes de integrar, verificar visualmente en navegadores y en el entorno real.
